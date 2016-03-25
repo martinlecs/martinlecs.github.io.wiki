@@ -1,0 +1,5 @@
+Welcome to the martinlecs.github.io wiki!
+
+So after seeing someone talk about using Jekyll to build their personal website, I got interested in it as I was also looking for something relatively simple, yet powerful to create a good looking website to have my CV and links to projects and a whole bunch of other cool things that I was planning to put on it. Jekyll is a powerful, static website generator -You write the files in markup, push and commit to git, and Jekyll will take care of all the formatting and webpage generation by itself. Sounds pretty neat!
+
+The purpose of this project is to a) create a personal website so that I can redirect recruiters to something that I've made and b) to learn more about front-end development and the use of Git, a very useful version control program. I'm hoping to learn some markup and css styling as well as get myself familiar with the basics of Git/GitHub and Jekyll.
